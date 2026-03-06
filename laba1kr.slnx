@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../labaa1/labaa1/labaa1.vcxproj" Id="4ec44aad-815a-4450-af09-d79950ba4528" />
+  <Project Path="3/3.vcxproj" Id="d65ba6c2-e8b4-48e6-8054-618c9c0c04db" />
+  <Project Path="4/4.vcxproj" Id="7fdefec1-6833-4b1f-940e-c0aa783f7d44" />
+  <Project Path="l/l.vcxproj" Id="51634ff1-5d22-4468-8d60-595e7303bb38" />
+</Solution>
